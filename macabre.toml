@@ -1,0 +1,8 @@
+name = "cgi"
+version = "1.0.0"
+[dependencies]
+gleam_stdlib = { git = "git@github.com:dusty-phillips/macabre_stdlib.git", ref = "main" }
+gleam_http = { git = "git@github.com:dusty-phillips/macabre_http.git", ref = "main" }
+envoy = { git = "git@github.com:dusty-phillips/macabre_envoy.git", ref = "main" }
+[dev-dependencies]
+gleeunit = { git = "git@github.com:dusty-phillips/macabre_gleeunit.git", ref = "main" }
